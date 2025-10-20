@@ -14,7 +14,7 @@ st.markdown("Aplikasi machine learning untuk klasifikasi grade Lemon")
 
 diameter = st.slider("Diameter", 40.0, 75.0, 51.0)
 berat = st.slider("Berat", 68.0, 150.0, 90.0)
-tebal_kulit = st.slider("Tebal Kulit", 3.0, 7, 5.0)
+tebal_kulit = st.slider("Tebal Kulit", 3.0, 7.0, 5.0)
 kadar_gula = st.slider("Kadar Gula", 6.0, 9.0, 7.0)
 asal_daerah = st.pills("Asal Daerah", ["Medan", "Malang", "California"], default="Malang")
 warna = st.pills("Warna", ["Hijau pekat", "Kuning kehijauan", "Kuning cerah"], default="Hijau pekat")
@@ -28,4 +28,5 @@ if st.button("Prediksi", type="primary"):
 	st.balloons()
 
 st.divider()
+
 st.caption("Dibuat dengan :lemon: oleh **Zian khairi **")
